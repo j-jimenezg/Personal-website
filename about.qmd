@@ -1,0 +1,99 @@
+---
+title: "About"
+format:
+  html:
+    linestretch: 1.5
+---
+
+## Academic and Research Experience
+
+### Education
+
+**MPH**
+
+*University of Puerto Rico, Medical Sciences Campus*
+
+San Juan, Puerto Rico
+
+Master of Public Health in Biostatistics
+
+**MSc**
+
+*University of Puerto Rico Río Piedras Campus*
+
+San Juan, Puerto Rico
+
+Master of Science in Applied Mathematics
+
+**BSc**
+
+*University of Puerto Rico at Humacao*
+
+Humacao, Puerto Rico
+
+Bachelor of Science in Computational Mathematics, Summa Cum Laude
+
+Early Admission
+
+### Publications and Technical Reports
+
+#### A Bayesian Age-Period-Cohort Approach for modeling fertility in Puerto Rico (2025)
+
+- arKiv Pre-print
+
+- **Authors**: *Jomarie Jiménez González, Hernando Mattei, Luis R. Pericchi Guerra, and Angélica M. Rosario Santos*
+
+- **Link**: <https://arxiv.org/abs/2504.01148>
+
+
+
+#### Non Planar arrays for capturing sunlight (2022)
+
+- Technical Report, May 2022
+
+- **Authors**: *Pablo V. Negrón Marrero, Jomarie Jiménez González* 
+
+- **Link**: <https://mate.uprh.edu/~pnegron/informes_tecnicos/arreglos_esp.pdf> 
+
+
+
+#### In Situ Analysis and Imaging of Aromatic Amidine at Varying Ligand Densities In Solid Phase (2019)
+
+- Analytical and Bioanalytical Chemistry 411, 1549-1559
+
+- **Authors**: *Christian J. Ortiz-Hernández, Adriana N. Santiago-Ruiz, Adaliz J. Torres-Rosado, Jomarie Jiménez González, Sean B. Yedell, Rolando Oyola, Ivan J. Dmochowski, José O. Sotero Esteva, Vibha Bansal & Ezio Fasoli*
+
+- **Journal**: <https://link.springer.com/article/10.1007/s00216-019-01588-6>
+
+### Talks and Poster Presentations
+
+#### **2025**
+
+*A Bayesian Age-Period-Cohort Approach for modeling fertility in Puerto Rico* (Poster Presentation)
+
+ - Population Association of America Annual Meeting, Washington DC
+
+*Bayesian methodological innovations for Age-Period-Cohort models*
+
+- 40th Interuniversity Mathematical Sciences Research Seminar (SIDIM), Ponce, PR (Oral Presentation)
+
+#### **2023**
+
+*Evaluation Of ¡Salud! Por La Vida, An Educational Intervention To Increase Colorectal Cancer Screening In Federally Qualified Health Centers In Puerto Rico* (Poster Presentation)
+
+- 16th AACR Conference on the Science of Cancer Health Disparities in Racial/Ethnic Minorities and the Medically Underserved, Orlando, Florida
+
+
+#### **2022**
+
+#### **2018**
+
+
+### Leadership
+
+President of the ASA-PR Student Chapter
+
+American Statistical Association, Puerto Rican Chapter
+
+2025-present
+
